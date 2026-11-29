@@ -1,11 +1,11 @@
 cask "azureum" do
-  version "1.5"
-  sha256 "4395a9b2acc7934f288782b5476b747709231a915b9777661bc8ead4074b81d9"
+  version "2.1"
+  sha256 "84060ff1153241f9cbfe64d0a60feaeb52e0c2a112100b0458995398479c783b"
 
-  url "https://azureum.de/files/Azureum-#{version}.dmg"
+  url "https://azureum.de/files/Azureum#{version}.zip"
   name "Azureum"
-  desc "Globus und Karte für macOS mit freien Geodaten"
-  homepage "https://azureum.de"
+  desc "Globus und Karte mit freien Geodaten"
+  homepage "https://azureum.de/"
 
   livecheck do
     url "https://azureum.de/appcast.xml"
@@ -13,7 +13,7 @@ cask "azureum" do
   end
 
   auto_updates true
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Azureum.app"
 
