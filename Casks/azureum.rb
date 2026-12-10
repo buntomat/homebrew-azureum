@@ -1,6 +1,6 @@
 cask "azureum" do
-  version "2.4.2"
-  sha256 "dce9e2b978ba174f7acabca747b0b4fb389a0fcea801df67c9fe08fd94606a66"
+  version "2.5"
+  sha256 "9c005d11ba031b5ef49917186e0145caa795509312b566f4292906059ef00f66"
 
   url "https://azureum.de/files/Azureum#{version}.zip"
   name "Azureum"
